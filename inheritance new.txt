@@ -1,0 +1,43 @@
+//A--->B  A, B, C----D
+class basec{//sub class
+	int x=20, y=10, z;
+	
+	void multi() {//sub method or additional method
+		z=x*y;
+		System.out.println(z);
+	}
+	
+	void div() {
+		z=x/y;
+		System.out.println(z);
+	}
+}
+//base class join with jclass
+//extends---inheritance(join the class together)
+public class jclass extends basec {//main class
+	
+	int a=100, b=50, c;//variable
+	
+	//()----function bracket
+	void add() {//method or function
+		c=a+b;
+		System.out.println(c);
+	}
+	void sub() {
+		c=a-b;
+		System.out.println(c);
+	}
+	
+public static void main(String[] args) {//main method
+		
+		jclass j=new jclass();//object
+		//new---to create memory space for object
+		
+		j.add();
+		j.sub();
+		j.multi();
+		j.div();
+		
+			
+	}
+}
